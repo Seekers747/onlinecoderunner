@@ -10,7 +10,7 @@ const LanguageSelector = ({language, onSelectLanguage } : {language: string; onS
         </Text>
         <Menu.Root>
             <Menu.Trigger asChild>
-                <Button variant="outline" size="sm">
+                <Button colorPalette="orange" variant="outline" size="sm">
                     {language}
                 </Button>
             </Menu.Trigger>

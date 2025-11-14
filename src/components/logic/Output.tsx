@@ -32,10 +32,10 @@ const Output = ({ editorRef, language }: OutputProps) => {
     return (
         <Box w="50%">
             <Text mb={2} fontSize="lg">Output</Text>
-            <Button variant="outline" colorScheme="green" mb={4} onClick={RunCode}>
+            <Button colorPalette="green" variant="outline" mb={4} onClick={RunCode}>
                 Run code
             </Button>
-            <Box height="75vh" p={2} border="1px solid" borderRadius={4} borderColor="#333">
+            <Box height="75vh" p={2} border="1px solid" borderRadius={4} borderColor="#333" style={{ whiteSpace: "pre" }}>
                 {output}
             </Box>
         </Box>

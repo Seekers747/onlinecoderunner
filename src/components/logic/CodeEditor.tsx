@@ -7,6 +7,7 @@ import { CodeSnippets } from "../../constants";
 import Output from "./Output";
 import * as monaco from "monaco-editor";
 import Export from "./Export";
+import Import from "./Import";
 
 const CodeEditor = () => {
   const editorRef = useRef<monaco.editor.IStandaloneCodeEditor | null>(null);
@@ -29,6 +30,7 @@ const CodeEditor = () => {
             <Box w="50%">
             <HStack gap={4} mb={4}>
                 <LanguageSelector language={language} onSelectLanguage={onSelectLanguage} />
+                <Import editorRef={editorRef} language={language} />
                 <Export editorRef={editorRef} language={language} />
             </HStack>
             <Editor
@@ -46,4 +48,4 @@ const CodeEditor = () => {
     );
 };
 
-export default CodeEditor;
+export default CodeEditor
