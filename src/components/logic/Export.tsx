@@ -31,7 +31,7 @@ const ExportCodeButton = ({ editorRef, language }: ExportProps) => {
         <Text mb={2} fontSize="lg">
             Download file
         </Text>
-        <Button variant="outline" colorScheme="blue" onClick={handleExport}>
+        <Button variant="outline" color="blue.500" colorScheme="blue" onClick={handleExport}>
             Export {language}
         </Button>
     </Box>

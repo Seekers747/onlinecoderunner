@@ -1,16 +1,12 @@
-import { Box, Container } from '@chakra-ui/react'
+import { Box } from '@chakra-ui/react'
 import CodeEditor from './components/logic/CodeEditor'
 
 function App() {
 
   return (
-    <>
-      <Container>
-        <Box minH="100vh" bg="#0f0a19" color="gray.500" px={6} py={8}>
-          <CodeEditor />
-        </Box>
-      </Container>
-    </>
+    <Box minH="100vh" bg="#0f0a19" color="gray.500" px={6} py={8}>
+      <CodeEditor />
+    </Box>
   )
 }
 
